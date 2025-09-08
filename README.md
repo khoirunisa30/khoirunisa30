@@ -3,7 +3,7 @@
 <h1 align="center">✨ Hi, I'm Deswita Aristaputri Khoirunisa ✨</h1>
 
 <p align="center">
-  <img src="Deswita.png" alt="Deswita" width="200" style="border-radius:50%">
+  <img src="poto4.jpg" alt="Deswita" width="200" style="border-radius:50%">
 </p>
 
 ---
